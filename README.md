@@ -156,7 +156,7 @@ Cursorの新規ウィンドウから簡単にセットアップできます：
 
 1. 設定ファイルを開く：
    ```bash
-   open /Users/daisukemiyata/aipm_v3/scripts_public/config/user_config.yaml
+   open /path/to/your_workspace/scripts_public/config/user_config.yaml
    ```
    または任意のエディタで `scripts_public/config/user_config.yaml` を開く
 
